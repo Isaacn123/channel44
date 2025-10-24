@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "830289866973",
+    "project_id": "channel44feedback",
+    "storage_bucket": "channel44feedback.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:830289866973:android:5e24cd896d8a33d2c3eb34",
+        "android_client_info": {
+          "package_name": "com.channel44.channel44"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "830289866973-mqeqbrmji4prunjf135u0moh8lnggn8f.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.channel44.channel44",
+            "certificate_hash": "e465ee05bd3153b845f410aa6b7d90fb5a3a82a4"
+          }
+        },
+        {
+          "client_id": "830289866973-84i8nr45bifggvgtno7u8bkghvt77sig.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBghF0pITX9ywrEJ_tq-2kBldoPOcFX3jw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "830289866973-84i8nr45bifggvgtno7u8bkghvt77sig.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "830289866973-grefqamli3vc8iv1rnhqjqau2bo16u7a.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.channel44.channel44Tv"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
